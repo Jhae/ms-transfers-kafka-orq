@@ -1,6 +1,7 @@
 package org.arones.infrastructure.adapter.in.rest;
 
 import java.time.OffsetDateTime;
+import java.time.ZoneOffset;
 import java.util.UUID;
 
 import jakarta.enterprise.context.ApplicationScoped;
@@ -48,7 +49,7 @@ public class TransfersTrxResourceAdapter implements TransfersTrxResource {
 
         final TransferDom transferDom = transferRestMapper.toDomain(requestDto,
                 UUID.randomUUID(), TransferStatusEnumDom.PROCESSING,
-                cliId, clientName, OffsetDateTime.now());
+                cliId, clientName, OffsetDateTime.now(ZoneOffset.UTC));
         log.debug("se obtiene objeto de dominio tranferencia: {}", transferDom);
 
         final TransferDom transferDomResult = transfersTrxService.addComissions(transferDom);
