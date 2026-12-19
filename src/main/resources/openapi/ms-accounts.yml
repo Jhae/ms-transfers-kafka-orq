@@ -9,7 +9,7 @@ info:
 
 
 servers:
-  - url: /operations/ms-accounts
+  - url: http://localhost:8080
     description: Servidor de producción
 
 tags:
@@ -238,10 +238,12 @@ components:
           description: id del propietario de la cuenta
           example: 1
         number:
+          nullable: true
           type: string
           description: Numero de cuenta
           example: "321654789"
         cci:
+          nullable: true
           type: string
           description: Numero de cuenta
           example: "01868432165498478659"
@@ -252,6 +254,7 @@ components:
           example: "PEN"
         balance:
           type: string
+          nullable: true
           description: saldo de la cuenta
           example: "1000.00"
         status:

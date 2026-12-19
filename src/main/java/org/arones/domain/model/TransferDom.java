@@ -81,7 +81,7 @@ public record TransferDom(
                     "Cuenta destino debe tener 7 o mas digitos");
         }
         // destinyAccCurrency - null
-//        Objects.requireNonNull(destinyAccCurrency, "destinyAccCurrency no puede ser nulo");
+
         // destinyFullName - null
         if (StringUtils.isNotBlank(destinyFullName)
                 && !DomainConstants.NAMES_PATTERN.matcher(destinyFullName).matches()) {

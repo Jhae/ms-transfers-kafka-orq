@@ -87,6 +87,6 @@ public class AddComissionsUseCase {
             case PROCESSING -> sagaKafkaCmdPort.sendValidateBalancesCmd(transferDom);
             case FAILED -> log.info("rollBack de added-comissions-event ORQ........");
             default -> log.info("nada default");
-        };
+        }
     }
 }

@@ -78,7 +78,7 @@ kafka:
     mechanism: PLAIN
     jaas:
       # sobreescrito Helm por ambiente
-      config: 'org.apache.kafka.common.security.plain.PlainLoginModule required username="ms-tranfers-kafka-orq" password="contrasena";'
+      config: 'org.apache.kafka.common.security.plain.PlainLoginModule required username="ms-transfers-kafka-orq" password="contrasena";'
 
 quarkus:
 
